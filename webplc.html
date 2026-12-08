@@ -7,15 +7,15 @@
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f141b;--sf:#19212b;--tx:#e5eaf1;--mu:#8995a5;--bd:#2b3543;--ac:#4a9ae8;--on:#3ddc84;--wire:#cfd6e0;color-scheme:dark}}
 :root[data-theme=dark]{--bg:#0f141b;--sf:#19212b;--tx:#e5eaf1;--mu:#8995a5;--bd:#2b3543;--ac:#4a9ae8;--on:#3ddc84;--wire:#cfd6e0;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--tx);font:13px/1.4 system-ui,"Noto Sans Thai",sans-serif}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,"Noto Sans Thai",sans-serif}
 header{display:flex;gap:8px;align-items:center;padding:8px 12px;background:var(--sf);border-bottom:1px solid var(--bd);flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:6px;font-size:22px;letter-spacing:-.02em}.logo .w{font-weight:300}.logo .p{font-weight:800;background:linear-gradient(90deg,#f26a2e,#f7b32b);-webkit-background-clip:text;background-clip:text;color:transparent}.sp{flex:1}
 .badge{padding:2px 10px;border-radius:10px;background:var(--bd);font-weight:700}.badge.run{background:var(--on);color:#fff}
-.app{display:grid;grid-template-columns:minmax(300px,420px) minmax(0,1fr);gap:10px;padding:10px;align-items:start}
+.app{display:grid;grid-template-columns:minmax(320px,470px) minmax(0,1fr);gap:10px;padding:10px;align-items:start}
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}}
 .pn{background:var(--sf);border:1px solid var(--bd);border-radius:8px;margin-bottom:10px;overflow:hidden}
 .tabs{display:flex;gap:4px;align-items:center;padding:6px 8px;background:var(--bg);border-bottom:1px solid var(--bd)}
-.sc{overflow:auto;max-height:230px}
+.sc{overflow:auto;max-height:300px}
 button,select,input{font:inherit;color:var(--tx);background:var(--sf);border:1px solid var(--bd);border-radius:5px;padding:3px 7px}
 button{cursor:pointer}button.a{background:var(--ac);color:#fff;border-color:var(--ac)}
 table{width:100%;border-collapse:collapse}th{text-align:left;font-size:11px;color:var(--mu);padding:2px 4px}
@@ -31,16 +31,17 @@ td{padding:1px 3px}td input,td select{width:100%;padding:2px 4px;border-color:tr
 .dv.on .lamp{background:var(--on);color:#fff}.dv.on .lamp.m{animation:sp .7s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
 .tb,#pal,#prop{padding:6px 8px;border-bottom:1px solid var(--bd);display:flex;gap:4px;flex-wrap:wrap;align-items:center}
-#lad{padding:8px;overflow:auto;min-height:190px;max-height:520px}
+#lad{padding:10px;overflow:auto;min-height:260px;max-height:72vh}
+#lad .rung{zoom:var(--z,1.4)}
 .rung{display:flex;align-items:flex-start;padding:4px 0;min-width:max-content;border-radius:6px}.rung.sl{background:color-mix(in srgb,var(--ac) 8%,transparent)}
-.rn{width:22px;color:var(--mu);cursor:pointer;font-weight:400;padding-top:20px}
-.rail{width:4px;align-self:stretch;min-height:54px;background:var(--wire)}
-.gr{position:relative;display:grid;grid-template-columns:repeat(8,90px);grid-auto-rows:54px}
+.rn{width:22px;color:var(--mu);cursor:pointer;font-weight:700;font-size:14px;padding-top:22px}
+.rail{width:4px;align-self:stretch;min-height:58px;background:var(--wire)}
+.gr{position:relative;display:grid;grid-template-columns:repeat(8,90px);grid-auto-rows:58px}
 .cl{cursor:pointer;overflow:hidden}.cl:hover{background:color-mix(in srgb,var(--ac) 7%,transparent)}
 .cl.sl{outline:2px solid var(--ac);outline-offset:-2px;background:color-mix(in srgb,var(--ac) 12%,transparent)}
 .cl.gh{background:repeating-linear-gradient(135deg,transparent 0 6px,color-mix(in srgb,var(--mu) 9%,transparent) 6px 12px)}
-.cl i{display:block;font-style:normal;font-size:11px;height:14px;line-height:14px;text-align:center;overflow:hidden;white-space:nowrap}
-.cl svg{display:block}.cl path,.cl circle,.cl rect{fill:none;stroke:var(--wire);stroke-width:2}.cl text{fill:var(--tx);stroke:none;font-size:11px}
+.cl i{display:block;font-style:normal;font-size:13.5px;font-weight:600;height:16px;line-height:16px;text-align:center;overflow:hidden;white-space:nowrap}
+.cl svg{display:block}.cl path,.cl circle,.cl rect{fill:none;stroke:var(--wire);stroke-width:2}.cl text{fill:var(--tx);stroke:none;font-size:12px;font-weight:600}
 .cl.nt i{color:var(--wr)}.cl.li .L,.cl.on .S,.cl.on .R{stroke:var(--on)}.cl.on circle.S{fill:color-mix(in srgb,var(--on) 25%,transparent)}
 .vl{position:absolute;width:2px;background:var(--wire);pointer-events:none}.vl.on{background:var(--on)}
 .dot{position:absolute;width:12px;height:12px;border-radius:50%;border:1px dashed var(--mu);opacity:0;cursor:pointer;z-index:2;background:var(--sf)}
@@ -49,7 +50,7 @@ td{padding:1px 3px}td input,td select{width:100%;padding:2px 4px;border-color:tr
 footer{text-align:center;color:var(--mu);font-size:12px;padding:14px 10px 20px}
 pre{margin:0;padding:8px;font:12px/1.5 ui-monospace,monospace;max-height:170px;overflow:auto;white-space:pre-wrap}
 .mu{color:var(--mu)}
-#sc{width:100%;max-height:250px;display:block}#sc text{fill:var(--tx);font-size:12px}#sc .sm{font-size:9px;fill:var(--mu)}#sc .bd{font-size:15px;font-weight:700;paint-order:stroke;stroke:var(--sf);stroke-width:3px}
+#sc{width:100%;max-height:290px;display:block}#sc text{fill:var(--tx);font-size:12px}#sc .sm{font-size:10px;fill:var(--mu)}#sc .bd{font-size:15px;font-weight:700;paint-order:stroke;stroke:var(--sf);stroke-width:3px}
 .flow{stroke-dasharray:6 6;animation:dash .5s linear infinite}@keyframes dash{to{stroke-dashoffset:-12}}
 .puff{fill:#9fb3c8;animation:pf 1s linear infinite}@keyframes pf{from{transform:translate(0,0);opacity:.9}to{transform:translate(22px,-8px);opacity:0}}
 .spin{animation:sp .6s linear infinite;transform-box:view-box;transform-origin:70px 95px}
@@ -59,8 +60,6 @@ pre{margin:0;padding:8px;font:12px/1.5 ui-monospace,monospace;max-height:170px;o
 <button id="nw">โปรเจกต์ใหม่</button><span class="sp"></span><span id="md" class="badge">PROG</span></header>
 <datalist id="tl"></datalist>
 <div class="app"><div>
-<div class="pn"><div class="tabs"><b>Tags</b></div><div id="tg" class="sc"></div></div>
-<div class="pn"><div class="tabs"><b>IO</b><span class="mu">กดปุ่มเพื่อจำลองอุปกรณ์</span></div><div id="io" class="iog"></div></div>
 <div class="pn"><div class="tabs"><b>Scene</b> Air Compressor<span class="sp"></span><button id="sr">↻</button></div>
 <svg id="sc" viewBox="0 0 360 204" role="img" aria-label="Air compressor simulation">
 <clipPath id="tcp"><rect x="110" y="112" width="230" height="56" rx="28"/></clipPath>
@@ -86,11 +85,12 @@ pre{margin:0;padding:8px;font:12px/1.5 ui-monospace,monospace;max-height:170px;o
 <path d="M300 112V98M300 86V80H318" stroke="var(--mu)" stroke-width="5" fill="none"/><path id="vb" d="M292 86L308 98V86L292 98Z" fill="var(--bd)" stroke="var(--tx)" stroke-width="2"/>
 <g id="pf" opacity="0"><circle class="puff" cx="322" cy="80" r="3"/><circle class="puff" style="animation-delay:.33s" cx="322" cy="80" r="3"/><circle class="puff" style="animation-delay:.66s" cx="322" cy="80" r="3"/></g>
 <text x="35" y="196" text-anchor="middle" class="sm">MOTOR · DO0</text><text x="70" y="44" text-anchor="middle" class="sm">PUMP</text><text x="235" y="46" text-anchor="middle" class="sm">PRESSURE GAUGE</text><text x="322" y="66" text-anchor="middle" class="sm">VENT · DO1</text>
-<text x="225" y="128" text-anchor="middle" class="sm">AIR TANK</text><text id="ps" x="225" y="152" text-anchor="middle" class="bd">0 psi</text></svg>
-<p class="mu" style="margin:0;padding:0 8px 8px;font-size:12px">① มอเตอร์ (DO0) หมุนสายพาน → ปั๊มอัดลมเข้าถัง ② ความดันในถังเพิ่ม เข็มวัดและระดับสีในถังขยับตาม ③ วาล์วระบาย (DO1) เปิดเพื่อปล่อยลม · เซนเซอร์ LOW (DI4) ติดเมื่อ ≤ 40 psi, HIGH (DI3) ติดเมื่อ ≥ 120 psi · หน้าปัด: เหลือง = ต่ำ, เขียว = ปกติ, แดง = สูง</p></div>
+<text x="225" y="128" text-anchor="middle" class="sm">AIR TANK</text><text id="ps" x="225" y="152" text-anchor="middle" class="bd">0 psi</text></svg></div>
+<div class="pn"><div class="tabs"><b>IO</b><span class="mu">กดปุ่มเพื่อจำลองอุปกรณ์</span></div><div id="io" class="iog"></div></div>
+<div class="pn"><div class="tabs"><b>Tags</b></div><div id="tg" class="sc"></div></div>
 </div><div style="min-width:0">
 <div class="pn"><div class="tabs"><button data-v="lad" class="a">Ladder</button><button data-v="st">Structured Text</button></div>
-<div id="lw"><div class="tb"><select id="mode"><option>PROG</option><option>RUN</option></select><button id="un" title="Undo (Ctrl+Z)">↶</button><button id="re" title="Redo (Ctrl+Y)">↷</button><button id="de" title="ลบคำสั่ง (Del)">ลบ</button><button id="ar">+ Rung</button><button id="dr">ลบ Rung</button><button id="up">↑</button><button id="dn">↓</button><button id="ic">แทรกช่อง</button><button id="dc">ลบช่อง</button></div><div class="help">คลิกช่อง แล้วกดเลข 1–8 หรือปุ่มพาเลตต์เพื่อวางคำสั่ง จากนั้น<b>เลือกแท็กจากแถบด้านบน</b> · ลูกศร = เลื่อนเคอร์เซอร์ · Del = ลบ · <b>วงกลมระหว่างแถว</b> = เส้นเชื่อมแนวตั้ง (ทำวงจรขนาน)</div>
+<div id="lw"><div class="tb"><select id="mode"><option>PROG</option><option>RUN</option></select><button id="un" title="Undo (Ctrl+Z)">↶</button><button id="re" title="Redo (Ctrl+Y)">↷</button><button id="de" title="ลบคำสั่ง (Del)">ลบ</button><button id="ar">+ Rung</button><button id="dr">ลบ Rung</button><button id="up">↑</button><button id="dn">↓</button><button id="ic">แทรกช่อง</button><button id="dc">ลบช่อง</button><span class="sp"></span><button id="zo" title="ย่อ Ladder">A−</button><span id="zl" class="mu" style="min-width:42px;text-align:center"></span><button id="zi" title="ขยาย Ladder">A+</button></div><div class="help">คลิกช่อง แล้วกดเลข 1–8 หรือปุ่มพาเลตต์เพื่อวางคำสั่ง จากนั้น<b>เลือกแท็กจากแถบด้านบน</b> · ลูกศร = เลื่อนเคอร์เซอร์ · Del = ลบ · <b>วงกลมระหว่างแถว</b> = เส้นเชื่อมแนวตั้ง (ทำวงจรขนาน)</div>
 <div id="pal"></div><div id="prop"></div><div id="lad"></div></div><pre id="stx" hidden></pre></div>
 <div class="pn"><div class="tabs"><button data-o="out" class="a">Output</button><button data-o="err">Errors <span id="ec"></span></button></div><pre id="olog"></pre><pre id="elog" hidden></pre></div>
 </div></div>
@@ -115,7 +115,7 @@ function exec(e,p,dt){const t=ft(e.a),k=e.k;
  else if(k=='CTU'){t.pre=e.pre;if(p&&!e.pw)t.acc++;e.pw=p;t.v=t.acc>=e.pre?1:0}
  else if(k=='RES'){if(p){t.acc=0;t.v=0}}
  else if(p){const b=rv(e.b),c=rv(e.c);sv(e.a,k=='ADD'?b+c:k=='SUB'?b-c:k=='MUL'?b*c:b)}}
-const C=8,CW=90,RH=54,vk=(b,w)=>b+','+w;
+const C=8,CW=90,RH=58,vk=(b,w)=>b+','+w;
 function mk(id,v){if(cache[id]===v)return;cache[id]=v;const e=document.getElementById(id);if(e)e.classList.toggle('on',v)}
 function mk2(id,pi,po){const v=(pi?1:0)|(po?2:0);if(cache[id]===v)return;cache[id]=v;const e=document.getElementById(id);if(e){e.classList.toggle('li',!!pi);e.classList.toggle('on',!!po)}}
 function runRung(g,r,dt){const R=g.c.length,p=Array(R).fill(false);p[0]=true;
@@ -145,8 +145,8 @@ function ch(g,r,w,c,sp,gh){const e=g.c[w]&&g.c[w][c],hd=`<div class="cl${gh?' gh
  return hd+(sp&&c>=sp[0]&&c<sp[1]?'<i></i><svg width="90" height="24"><path class="L" d="M0 12H45"/><path class="R" d="M45 12H90"/></svg>':'')+'</div>'}
 function rg(g,r){const s=sel&&sel.r==r,Rd=Math.min(8,Math.max(g.c.length+(s?1:0),s?sel.w+1:0,1));let cells='',dots='';
  for(let w=0;w<Rd;w++){const sp=span(g,w);for(let c=0;c<C;c++)cells+=ch(g,r,w,c,sp,w>=g.c.length)}
- const vls=Object.keys(g.v).map(k=>{const[b,w]=k.split(',').map(Number);return`<div class="vl" id="v${r}-${b}-${w}" style="left:${b*CW-1}px;top:${w*RH+26}px;height:${RH}px"></div>`}).join('');
- for(let w=0;w<Rd-1;w++)for(let b=0;b<C;b++)dots+=`<div class="dot" data-j="${r},${b},${w}" style="left:${b*CW-6}px;top:${w*RH+47}px"></div>`;
+ const vls=Object.keys(g.v).map(k=>{const[b,w]=k.split(',').map(Number);return`<div class="vl" id="v${r}-${b}-${w}" style="left:${b*CW-1}px;top:${w*RH+28}px;height:${RH}px"></div>`}).join('');
+ for(let w=0;w<Rd-1;w++)for(let b=0;b<C;b++)dots+=`<div class="dot" data-j="${r},${b},${w}" style="left:${b*CW-6}px;top:${w*RH+51}px"></div>`;
  return`<div class="rung${s?' sl':''}"><b class="rn" data-rg="${r}">${r}</b><u class="rail"></u><div class="gr" style="width:${C*CW}px;height:${Rd*RH}px">${cells}${vls}${dots}</div><u class="rail"></u></div>`}
 function render(){$('#lad').innerHTML=prog.map(rg).join('')||'<p class="mu" style="padding:8px">ยังไม่มี Rung – กด + Rung</p>';cache={};hl();props()}
 function draw(){render();stx();errs();save()}
@@ -179,7 +179,7 @@ function shiftC(g,c,d){const LC=C-2;if(d>0&&g.c.some(r=>r[LC])){say('ไม่�
  const nv={};for(const k in g.v){let[b,w]=k.split(',').map(Number);if(b>c&&b<C-1)b+=d;nv[vk(b,w)]=1}g.v=nv}
 function undo(){if(guard()||!hist.length)return;fut.push(JSON.stringify(prog));prog=JSON.parse(hist.pop());draw()}
 function redo(){if(guard()||!fut.length)return;hist.push(JSON.stringify(prog));prog=JSON.parse(fut.pop());draw()}
-const ACT={un:undo,re:redo,de:del,up:()=>mr(-1),dn:()=>mr(1),
+const ACT={zo:()=>setZ(-.15),zi:()=>setZ(.15),un:undo,re:redo,de:del,up:()=>mr(-1),dn:()=>mr(1),
  ar(){if(guard())return;snap();const r=sel?sel.r+1:prog.length;prog.splice(r,0,newRung());sel={r,w:0,c:0};draw()},
  dr(){if(!sel||guard())return;snap();prog.splice(sel.r,1);sel=prog.length?{r:Math.min(sel.r,prog.length-1),w:0,c:0}:null;draw()},
  ic(){if(!sel||guard()||sel.c>C-2)return;snap();shiftC(prog[sel.r],sel.c,1);draw()},
@@ -264,6 +264,8 @@ function scene(m,v){const on=!!(m&&m.v),vo=!!(v&&v.v),h=P/150*56,col=P>=120?'#e5
  $('#fw').classList.toggle('spin',on);$('#mt').setAttribute('fill',on?'var(--on)':'var(--bd)');$('#fl').setAttribute('opacity',on?1:0);
  $('#vb').setAttribute('fill',vo?'var(--on)':'var(--bd)');$('#pf').setAttribute('opacity',vo?1:0);
  $('#lw').setAttribute('fill',lo&&lo.v?'var(--on)':'var(--bd)');$('#hw').setAttribute('fill',hi&&hi.v?'#e5484d':'var(--bd)')}
+let Z=1.4;try{Z=+localStorage.getItem('webplc-zoom')||1.4}catch(e){}
+function setZ(d){Z=Math.max(.8,Math.min(2.6,Math.round((Z+d)*100)/100));$('#lad').style.setProperty('--z',Z);$('#zl').textContent=Math.round(Z*100)+'%';try{localStorage.setItem('webplc-zoom',Z)}catch(e){}}
 let last=performance.now();setInterval(()=>{const n=performance.now(),dt=Math.min(n-last,200);last=n;phys(dt);if(mode=='RUN')scan(dt);paint()},50);
-if(!load()){base();prog=[newRung()];sel={r:0,w:0,c:0}}rt();pal();draw();say('พร้อมใช้งาน – อยู่ในโหมด PROG');
+if(!load()){base();prog=[newRung()];sel={r:0,w:0,c:0}}rt();pal();setZ(0);draw();say('พร้อมใช้งาน – อยู่ในโหมด PROG');
 </script></body></html>
