@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>webPLC</title>
+<style>
+:root{--bg:#eef1f5;--sf:#fff;--tx:#18202b;--mu:#6b7686;--bd:#d3d9e1;--ac:#f26a2e;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f141b;--sf:#19212b;--tx:#e5eaf1;--mu:#8995a5;--bd:#2b3543;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f141b;--sf:#19212b;--tx:#e5eaf1;--mu:#8995a5;--bd:#2b3543;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Noto Sans Thai",sans-serif;display:flex;flex-direction:column}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 20px;gap:28px}
+.logo{display:flex;align-items:center;gap:10px;font-size:44px;letter-spacing:-.02em;margin:0}
+.logo .w{font-weight:300}.logo .p{font-weight:800;background:linear-gradient(90deg,#f26a2e,#f7b32b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;width:100%;max-width:560px}
+.card{display:flex;flex-direction:column;align-items:center;gap:12px;padding:24px 16px;background:var(--sf);border:2px solid var(--bd);border-radius:14px;color:var(--tx);text-decoration:none;font-weight:700;font-size:20px;transition:transform .15s,border-color .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{border-color:var(--ac);transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.12);outline:none}
+.card svg{width:96px;height:72px}.card svg *{stroke:var(--tx);stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:14px 10px 20px}
+</style></head><body>
+<main>
+<h1 class="logo"><svg width="48" height="48" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#f26a2e"/><path d="M10 6V22M18 6V22M10 11H18M10 17H18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><span class="w">web</span><span class="p">PLC</span></h1>
+<nav class="list">
+<a class="card" href="Air_compressor.html"><svg viewBox="0 0 96 72" aria-hidden="true"><rect x="22" y="38" width="66" height="22" rx="11"/><path d="M34 60v8M76 60v8M30 38V24h12v14M36 24V14"/><circle cx="64" cy="22" r="9"/><path d="M64 22l4-5M64 31v7"/></svg>Air Compressor</a>
+<a class="card" href="Garage_Door.html"><svg viewBox="0 0 96 72" aria-hidden="true"><path d="M10 66V24L48 6l38 18v42"/><rect x="26" y="30" width="44" height="36"/><path d="M26 42h44M26 54h44"/></svg>Garage Door</a>
+</nav>
+</main>
+<footer>© 2026 webPLC · Created by Jirapong Sukkreerak</footer>
+</body></html>

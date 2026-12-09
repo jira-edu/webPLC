@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="th"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>webPLC – PLC Ladder Simulator</title>
+<title>webPLC – Air Compressor</title>
 <style>
 :root{--bg:#eef1f5;--sf:#fff;--tx:#18202b;--mu:#6b7686;--bd:#d3d9e1;--ac:#2d80d2;--on:#18a957;--wr:#e5484d;--wire:#222;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f141b;--sf:#19212b;--tx:#e5eaf1;--mu:#8995a5;--bd:#2b3543;--ac:#4a9ae8;--on:#3ddc84;--wire:#cfd6e0;color-scheme:dark}}
@@ -47,6 +47,7 @@ td{padding:1px 3px}td input,td select{width:100%;padding:2px 4px;border-color:tr
 .dot{position:absolute;width:12px;height:12px;border-radius:50%;border:1px dashed var(--mu);opacity:0;cursor:pointer;z-index:2;background:var(--sf)}
 .rung:hover .dot,.rung.sl .dot{opacity:.45}.dot:hover{opacity:1!important;background:var(--ac)}
 .help{padding:4px 8px;color:var(--mu);font-size:11px;border-bottom:1px solid var(--bd)}
+.bk{color:var(--ac);text-decoration:none;font-weight:600}.bk:hover{text-decoration:underline}
 footer{text-align:center;color:var(--mu);font-size:12px;padding:14px 10px 20px}
 pre{margin:0;padding:8px;font:12px/1.5 ui-monospace,monospace;max-height:170px;overflow:auto;white-space:pre-wrap}
 .mu{color:var(--mu)}
@@ -57,7 +58,7 @@ pre{margin:0;padding:8px;font:12px/1.5 ui-monospace,monospace;max-height:170px;o
 </style></head><body>
 <header><b class="logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#f26a2e"/><path d="M10 6V22M18 6V22M10 11H18M10 17H18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><span class="w">web</span><span class="p">PLC</span></b>
 
-<button id="nw">โปรเจกต์ใหม่</button><span class="sp"></span><span id="md" class="badge">PROG</span></header>
+<span class="mu">· Air Compressor Simulation</span><button id="nw">โปรเจกต์ใหม่</button><span class="sp"></span><a class="bk" href="index.html">⌂ หน้าแรก</a><span id="md" class="badge">PROG</span></header>
 <datalist id="tl"></datalist>
 <div class="app"><div>
 <div class="pn"><div class="tabs"><b>Scene</b> Air Compressor<span class="sp"></span><button id="sr">↻</button></div>
